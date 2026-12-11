@@ -8,6 +8,7 @@
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
 ![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=black)
 ![OR-Tools](https://img.shields.io/badge/OR--Tools-CP--SAT-4285F4)
+![Lisans](https://img.shields.io/badge/Lisans-MIT-green)
 
 > ⏱️ **Hackathon projesi:** SessizSınıf bir hackathon kapsamında geliştirildi ve fikirden çalışan prototipe **4 saat içinde** tamamlandı.
 > Backend (FastAPI + CP-SAT optimizasyonu), frontend (React + Tailwind), yapay zekâ entegrasyonu (Gemini + kural tabanlı yedek), 32 otomatik test ve 5 demo senaryosu bu süre içinde hazırlandı.
@@ -225,5 +226,22 @@ sessizsinif/
     requirements.txt
   frontend/
     src/ api/ components/ pages/ types/ lib/ App.tsx main.tsx
-  README.md  .env.example  .gitignore  run.sh  run.bat
+  README.md  LICENSE  .env.example  .gitignore  run.sh  run.bat
 ```
+
+---
+
+## Geliştiriciler
+
+Bu proje hackathon süresince iki kişilik bir ekip olarak geliştirildi:
+
+| Geliştirici | GitHub |
+|---|---|
+| Hasan | [@lhasanseker](https://github.com/lhasanseker) |
+| Nazire Aygündüz | [@NazireAygunduz](https://github.com/NazireAygunduz) |
+
+---
+
+## Lisans
+
+Bu proje [MIT Lisansı](LICENSE) ile lisanslanmıştır.
