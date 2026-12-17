@@ -1,4 +1,4 @@
-# SessizSınıf 🔇
+# SessizSınıf
 
 **Gürültü ve arıza duyarlı akıllı ders–sınıf planlama sistemi.**
 
